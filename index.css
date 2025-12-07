@@ -1,0 +1,119 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #4b79a1, #283e51);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+#container {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+#name {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: #283e51;
+}
+
+
+#row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#inputbox {
+    flex: 1;
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+    outline: none;
+    transition: 0.3s;
+}
+
+#inputbox:focus {
+    border-color: #4b79a1;
+}
+
+#add {
+    padding: 12px 20px;
+    background: #4b79a1;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#add:hover {
+    background: #355777;
+}
+
+
+#ListItems {
+    list-style: none;
+}
+
+#ListItems li {
+    background: #f4f4f4;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    font-size: 16px;
+    position: relative;
+    cursor: pointer;
+    user-select: none;
+    transition: 0.3s;
+}
+
+#ListItems li:hover {
+    background: #e8e8e8;
+}
+
+
+#ListItems li.checked {
+    text-decoration: line-through;
+    color: #888;
+    background: #dcdcdc;
+}
+
+
+#ListItems li span {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 22px;
+    cursor: pointer;
+    color: #ff4d4d;
+    transition: 0.2s;
+}
+
+#ListItems li span:hover {
+    color: #d60000;
+    transform: translateY(-50%) scale(1.1);
+}
+
+
+@media (max-width: 480px) {
+    #container {
+        max-width: 95%;
+    }
+}
